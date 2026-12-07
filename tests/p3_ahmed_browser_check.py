@@ -1,0 +1,28 @@
+"""Standalone Chromium regression; run with backend and frontend servers using disposable DB."""
+from playwright.sync_api import sync_playwright, expect
+
+with sync_playwright() as p:
+    browser = p.chromium.launch()
+    page = browser.new_page()
+    page.goto("http://localhost:5173")
+    expect(page.locator("#counts button")).to_have_count(3)
+    page.get_by_role("button", name="Courses").click()
+    page.get_by_label("Course name").fill("P3 Regression Course")
+    page.get_by_role("button", name="Save course").click()
+    expect(page.locator("#course-list")).to_contain_text("P3 Regression Course")
+    page.get_by_role("button", name="Assignments").click()
+    page.get_by_role("button", name="Add assignment").click()
+    page.get_by_label("Title").fill("Regression task")
+    page.get_by_label("Due date").fill("2027-01-01")
+    page.get_by_role("button", name="Save assignment").click()
+    expect(page.locator("#assignment-list")).to_contain_text("Regression task")
+    page.get_by_role("button", name="Courses").click()
+    page.locator("#course-list").get_by_role("button", name="Delete").click()
+    page.locator("#confirm-dialog").get_by_role("button", name="Delete").click()
+    expect(page.locator("#banner")).to_contain_text("This course still has assignments.")
+    page.wait_for_timeout(500)
+    expect(page.locator("#banner")).to_be_visible()
+    page.get_by_role("button", name="Assignments").click()
+    expect(page.locator("#assignment-list")).to_contain_text("Regression task")
+    print("PASS: course creation, assignment creation, conflict banner remains visible, assignment retained.")
+    browser.close()
