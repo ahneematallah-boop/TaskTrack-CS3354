@@ -101,7 +101,8 @@ function renderCourses() {
 // ---------- actions ----------
 async function setStatus(a, status) {
   const r = await api("PATCH", `/assignments/${a.id}/status`, { status });
-  if (!r.ok) banner(r.error.message); await refresh();
+  if (!r.ok) { banner(r.error.message); return; }
+  await refresh();
 }
 function confirmDelete(text, onYes) {
   const d = $("#confirm-dialog"); $("#confirm-text").textContent = text;
@@ -111,7 +112,7 @@ function confirmDelete(text, onYes) {
 async function remove(path) {
   const r = await api("DELETE", path + "?confirmed=true");
   banner(r.ok ? "" : r.status === 409 ? "This course still has assignments. Move or delete them first." : r.error.message);
-  await refresh();
+  if (r.ok) await refresh();
 }
 
 function openAssignment(a) {
