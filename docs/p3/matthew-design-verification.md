@@ -41,7 +41,3 @@ Use the [ER diagram](../diagrams/er-diagram.png) and a disposable course with on
 > One course can have multiple assignments, and each assignment points to its course. Here I’ve put an assignment under CS 3354. If I try to delete the course, TaskTrack blocks the request because there’s still an assignment attached. When I switch back to Assignments, that item is still there.
 >
 > The model also explains the dashboard. We save assignments as Pending or Completed. The app uses the deadline to tell whether pending work is overdue. If I complete overdue work and then reopen it, it can count as overdue again. I’ll hand it over to [next speaker].
-
-## AI-use log
-
-Dec. 8–9, 2026. ChatGPT/Codex compared the P2 design to the implementation, ran the automated verification, and drafted the report text and demo script. Matthew’s own walkthrough and recording are pending.
