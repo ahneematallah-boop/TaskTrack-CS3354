@@ -107,7 +107,7 @@ From above execution, all 10 backend integration tests have been passed.
 
 In the storage failure test, the intentional errors are generated while simulating the database failure.   Above error log does not make the test fail.
 
-Test results transcript is stored at: 
+Test results transcript is stored at:
 
 `docs/p3/jacqueline-test-results.txt`
 
