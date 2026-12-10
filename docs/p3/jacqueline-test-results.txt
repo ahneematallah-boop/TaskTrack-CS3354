@@ -1,0 +1,17 @@
+test_counts_reopen_and_filters (tests.test_backend_windows.BackendTests.test_counts_reopen_and_filters) ... ok
+test_course_rename_and_restrict_delete (tests.test_backend_windows.BackendTests.test_course_rename_and_restrict_delete) ... ok
+test_deadline_boundary_dst_and_title_tie_break (tests.test_backend_windows.BackendTests.test_deadline_boundary_dst_and_title_tie_break) ... ok
+test_delete_confirmation_and_missing_record (tests.test_backend_windows.BackendTests.test_delete_confirmation_and_missing_record) ... ok
+test_empty_dashboard (tests.test_backend_windows.BackendTests.test_empty_dashboard) ... ok
+test_invalid_edit_keeps_original_and_valid_edit_retains_status (tests.test_backend_windows.BackendTests.test_invalid_edit_keeps_original_and_valid_edit_retains_status) ... ok
+test_json_security_and_error_envelopes (tests.test_backend_windows.BackendTests.test_json_security_and_error_envelopes) ... ok
+test_persistence_across_app_restart (tests.test_backend_windows.BackendTests.test_persistence_across_app_restart) ... ok
+test_storage_failure_returns_error_and_rolls_back (tests.test_backend_windows.BackendTests.test_storage_failure_returns_error_and_rolls_back) ... [2026-12-10 12:42:31,070] ERROR in app: Storage operation failed: test failure
+[2026-12-10 12:42:31,070] ERROR in app: Storage operation failed: disk unavailable
+ok
+test_validation_does_not_create_partial_records (tests.test_backend_windows.BackendTests.test_validation_does_not_create_partial_records) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.248s
+
+OK
