@@ -1,14 +1,14 @@
-\# P3 Testing and Quality Evidence
+# P3 Testing and Quality Evidence
 
-\*\*Project:\*\* TaskTrack-CS3354  
+**Project:** TaskTrack-CS3354  
 
-\*\*Team Member:\*\* Jacqueline Rodriguez  
+**Team Member:** Jacqueline Rodriguez  
 
-\*\*Date:\*\* December 10, 2026
+**Date:** December 10, 2026
 
 
 
-\## 1. Testing Environment and Independent Setup
+## 1. Testing Environment and Independent Setup
 
 
 
@@ -20,17 +20,17 @@ My testing environment includes the following:
 
 
 
-\- OS: Windows
+- OS: Windows
 
-\- Python Version: 3.12.10
+- Python Version: 3.12.10
 
-\- Virtual Environment: Python `.venv`
+- Virtual Environment: Python `.venv`
 
-\- Backend Framework: Flask
+- Backend Framework: Flask
 
-\- Database: SQLite
+- Database: SQLite
 
-\- Testing framework: Python `unittest`
+- Testing framework: Python `unittest`
 
 
 
@@ -50,7 +50,7 @@ Testing file includes explicitly closed connection of the SQLite in the storage 
 
 
 
-\## 2. Test Partitions
+## 2. Test Partitions
 
 
 
@@ -58,25 +58,16 @@ We have tested various valid, invalid and boundary input types in the backend in
 
 
 
-| Test Partition       | Categories                      |
-
-| -------------------- | ------------------------------- |
-
-| Course Management    | Valid course renaming;         Restrictive course deletion; Successful course deletion after removing all assignments in that course  |
-
-| Assignment Management| Valid creation, editing, deleting and changing status of assignments          |
-
-| Input validation     | Invalid empty title;    Invalid id;     Invalid date; wrong type and unsupported fields              |
-
-| Deadline Handling    | Valid boundary deadlines;    Overdue assignments; Daylight saving time and assignment order              |
-
-| Dashboard           | Empty dashboard;     pending and complete count; overdue count and filtering            |
-
-| Database Persistence | Saving the state of the assignment status and reloading the same from database after application restart           |
-
-| Error Handling       | Simulation of database failure;     transaction rollback; and unavailable storage             |
-
-| Security            | Invalid JSON data;         Unsupported content types; suspect input;     invalid host and invalid origin           |
+| Test Partition | Categories |
+|---|---|
+| Course Management | Valid course renaming; restricted deletion; successful deletion after removing assignments |
+| Assignment Management | Valid creation, editing, deletion, and status changes |
+| Input Validation | Empty titles, invalid IDs, invalid dates, incorrect data types, and unsupported fields |
+| Deadline Handling | Deadline boundaries, overdue assignments, daylight saving time, and assignment ordering |
+| Dashboard | Empty dashboard, pending and completed counts, overdue counts, and filtering |
+| Database Persistence | Saving and retrieving assignment status after an application restart |
+| Error Handling | Simulated database failures, transaction rollback, and unavailable storage |
+| Security | Invalid JSON, unsupported content types, suspicious input, invalid hosts, and invalid origins |
 
 
 
@@ -84,7 +75,7 @@ Above ensures that our TaskTrack system can handle both valid user actions and i
 
 
 
-\## 3. Oracle Sources
+## 3. Oracle Sources
 
 
 
@@ -96,23 +87,23 @@ In the process of backend verification, the oracle sources used in our test are 
 
 
 
-\*\*API Response Expectations\*\*: Comparison between the actual HTTP status codes and expected response of 200, 201, 204, 400, 403, 404, 409, 413, 415, and 503
+**API Response Expectations**: Comparison between the actual HTTP status codes and expected response of 200, 201, 204, 400, 403, 404, 409, 413, 415, and 503
 
 
 
-\*\*Database State\*\*: Validation of correct creation, updation, deletion and retention of assignments and courses
+**Database State**: Validation of correct creation, updation, deletion and retention of assignments and courses
 
 
 
-\*\*Business Rules\*\*:   There are no courses that can be deleted as long as there are any assignments in that course;   Assignments require a delete confirmation message;   There is no invalid edit which changes any existing record
+**Business Rules**:   There are no courses that can be deleted as long as there are any assignments in that course;   Assignments require a delete confirmation message;   There is no invalid edit which changes any existing record
 
 
 
-\*\*Fixed Testing Clock\*\*: Tests with fixed date and time in order to verify overdue assignments and handling of Daylight saving time
+**Fixed Testing Clock**: Tests with fixed date and time in order to verify overdue assignments and handling of Daylight saving time
 
 
 
-\*\*Expected error responses\*\*:   Tests which validate invalid requests or simulation of storage failure and returns error responses
+**Expected error responses**:   Tests which validate invalid requests or simulation of storage failure and returns error responses
 
 
 
@@ -120,7 +111,7 @@ Above expected outcome is verified via assertions in backend tests.
 
 
 
-\## 4. Test Execution and Results
+## 4. Test Execution and Results
 
 
 
@@ -164,19 +155,19 @@ Completed successfully.
 
 
 
-\*\*Final recorded results\*\*:  
+**Final recorded results**:  
 
 
 
-\- Number of tests run: 10
+- Number of tests run: 10
 
-\- Tests passed: 10
+- Tests passed: 10
 
-\- Tests errored: 0
+- Tests errored: 0
 
-\- Tests failed: 0
+- Tests failed: 0
 
-\- Run Time: 0.248 seconds
+- Run Time: 0.248 seconds
 
 
 
@@ -196,19 +187,19 @@ Test results transcript is stored at:
 
 
 
-\## 5. Limitations and Recommendations
+## 5. Limitations and Recommendations
 
 
 
-\- \*\*Temporary SQLite database file removal issue\*\*:   Above original test suite provides occasional Windows file access errors while deleting the temporary SQLite database file.   The above local testing copy is successfully executed, but this does not assure that the original test suite will pass consistently on Windows
+- **Temporary SQLite database file removal issue**:   Above original test suite provides occasional Windows file access errors while deleting the temporary SQLite database file.   The above local testing copy is successfully executed, but this does not assure that the original test suite will pass consistently on Windows
 
 
 
-\- \*\*Differences between test environments\*\*:   Test result differs based on the testing environment due to file handling differences, dependency issue and SQLite connection issue.
+- **Differences between test environments**:   Test result differs based on the testing environment due to file handling differences, dependency issue and SQLite connection issue.
 
 
 
-\- \*\*Testing scope\*\*:   As part of my independent verification test, I have restricted to only backend integration tests. This test does not assure that the frontend browser interaction tests have been carried out too.
+- **Testing scope**:   As part of my independent verification test, I have restricted to only backend integration tests. This test does not assure that the frontend browser interaction tests have been carried out too.
 
 
 
@@ -216,17 +207,17 @@ Recommendations:
 
 
 
-1\. Closing of SQLite connection explicitly before the deletion of temporary database file.
+1. Closing of SQLite connection explicitly before the deletion of temporary database file.
 
-2\. Consistent execution of the above original test suite both on Windows and Linux.
+2. Consistent execution of the above original test suite both on Windows and Linux.
 
-3\. Include the timezone dependency in setup instructions wherever needed.
+3. Include the timezone dependency in setup instructions wherever needed.
 
-4\. Continuation of frontend verification test to validate complete end-to-end workflow.
+4. Continuation of frontend verification test to validate complete end-to-end workflow.
 
 
 
-\## 6. Conclusion
+## 6. Conclusion
 
 
 
