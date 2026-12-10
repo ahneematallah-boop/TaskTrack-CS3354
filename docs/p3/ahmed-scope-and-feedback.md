@@ -1,7 +1,7 @@
 # P3 — Scope inventory and feedback response
 
 **Prepared for Ahmed Neematallah (Person 1), CS 3354 TaskTrack, Fall 2026.**
-Repository: https://github.com/ahneematallah-boop/TaskTrack-CS3354
+Repository: <https://github.com/ahneematallah-boop/TaskTrack-CS3354>
 Audited baseline: `fe7bb6e020fbcebd7cabdb64dc94674aedbc377a`, December 4, 2026 CT.
 This is a P3 report inclusion candidate, not a replacement for the required team PDF. Recheck against final main before submission.
 
