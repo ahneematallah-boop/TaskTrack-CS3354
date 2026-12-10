@@ -4,7 +4,9 @@ Matthew Oksanen, CS 3354 TaskTrack
 
 ## Final report section
 
-In P2, Matthew documented TaskTrack’s high-level design and contributed the class and ER diagrams. The P3 review follows those relationships and rules into the working app. [High-level design](../high-level-design.md) · [P2 design PR #6](https://github.com/ahneematallah-boop/TaskTrack-CS3354/pull/6) · [Diagram commit](https://github.com/ahneematallah-boop/TaskTrack-CS3354/commit/e3aa41bfeb2552fcb1bef246e7b766f74af5e766)
+In P1, I wrote the TaskTrack use cases, including what happens when a student tries to delete a course that still has assignments. [P1 use-case commit](https://github.com/ahneematallah-boop/TaskTrack-CS3354/commit/4b450c9a7a5ec8961c384ff7db0afb0a683a9f30)
+
+In P2, I documented the high-level design in PR #6 and added the class and ER diagrams in a separate commit. For P3, I compared those design rules with how the final app handles courses, assignments, and overdue work. [P2 design PR #6](https://github.com/ahneematallah-boop/TaskTrack-CS3354/pull/6) · [P2 diagram commit](https://github.com/ahneematallah-boop/TaskTrack-CS3354/commit/e3aa41bfeb2552fcb1bef246e7b766f74af5e766)
 
 | P2 design | P3 implementation |
 | --- | --- |
