@@ -122,7 +122,7 @@ class BackendTests(unittest.TestCase):
         response = self.client.patch(f"/api/assignments/{task['id']}/status", json={"status": "Completed"})
         self.assertEqual(response.status_code, 503)
         self.assertEqual(self.client.get(f"/api/assignments/{task['id']}").json['data']['status'], 'Pending')
-        with patch('backend.service.database', side_effect=sqlite3.OperationalError('disk unavailable')):
+        with patch('backend.storage.database', side_effect=sqlite3.OperationalError('disk unavailable')):
             response = self.client.get('/api/dashboard')
         self.assertEqual(response.status_code, 503)
         self.assertNotIn('data', response.json)

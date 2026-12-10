@@ -6,14 +6,14 @@
 
 ## 1. Architecture and implementation status
 
-TaskTrack uses a layered web architecture: a browser interface calls a JSON HTTP API; application services validate changes and calculate workload; a data layer persists records in SQLite. One backend process serves one local student's workspace. This implements the separation required by NFR-13 without adding distributed services.
+TaskTrack uses a strict layered web architecture ([ADR-001](adr/ADR-001-layered-architecture.md)): a browser interface calls a JSON HTTP API; application services validate changes and calculate workload; a data layer persists records in SQLite. One backend process serves one local student's workspace. This implements the separation required by NFR-13 without adding distributed services.
 
 | Layer | Responsibilities | Artifact and current status |
 | --- | --- | --- |
 | Frontend | Dashboard, assignment list/details, course list, assignment form, confirmation dialogs, responsive layout | [Frontend integration guide](../frontend/README.md); screens remain Person 6's contribution |
 | Backend HTTP adapter | Routes, JSON responses, HTTP errors, local request boundary | [Flask application](../backend/app.py), implemented |
 | Application services | Validate commands, manage courses and assignments, derive deadlines, sort/filter lists, compute dashboard | [Services](../backend/service.py), implemented |
-| Data access | Connection lifecycle, parameterized SQL, transactions, foreign keys | [Storage](../backend/storage.py), implemented; services issue SQL through this boundary |
+| Data access | Connection lifecycle, all parameterized SQL, transactions, foreign keys | [Storage](../backend/storage.py), implemented; the only module that holds SQL (enforced since P3 by [architecture tests](../tests/test_architecture.py)) |
 | Database | Persist local owner, courses, assignments; reject orphaned assignments and unsafe course deletion | [Schema](../data/schema.sql), implemented; runtime file is ignored by Git |
 | Verification | Exercise API behavior against temporary SQLite databases | [Integration tests](../tests/test_backend.py) and [backend CI](../.github/workflows/backend.yml) |
 
