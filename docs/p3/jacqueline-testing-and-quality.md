@@ -42,7 +42,7 @@ I have run the backend integration tests via Command Prompt.
 
 
 
-In running the original test suite, I faced occasional Windows file access error while removal of the temporary SQLite database file. In order to further investigate the issue, I have created an independent testing copy of the test file and named it `test\_backend\_windows.py` without altering the original test file.
+In running the original test suite, I faced occasional Windows file access error while removal of the temporary SQLite database file. In order to further investigate the issue, I have created an independent testing copy of the test file and named it `test_backend_windows.py` without altering the original test file.
 
 
 
@@ -147,9 +147,9 @@ Then, I have executed below command:
 
 
 
-`python -m unittest tests/test\_backend\_windows.py -v`
+`python -m unittest discover -s docs/p3 -p test_backend_windows.py -v`
 
-
+This test file for windows environment is available at `docs/p3/test_backend_windows.py` for making it repeatable. This test file is not placed inside the `tests` directory because then the automated test discovery of the back-end will make duplicate tests.
 
 Completed successfully.
 
