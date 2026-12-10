@@ -35,9 +35,3 @@ The [browser regression](../../tests/p3_ahmed_browser_check.py) also passed in h
 ## Individual demo segment
 
 Use the [ER diagram](../diagrams/er-diagram.png) and a disposable course with one assignment. Follow the [local setup instructions](../../frontend/README.md) to run the app. In Courses, confirm deletion and show the conflict message. Switch to Assignments and show that the saved item is still there.
-
-> Hi, I’m Matthew Oksanen from Team [team number]. In P2 I worked on TaskTrack’s high-level design and contributed the class and database diagrams. For P3 I’m showing how those relationships work in the app.
->
-> One course can have multiple assignments, and each assignment points to its course. Here I’ve put an assignment under CS 3354. If I try to delete the course, TaskTrack blocks the request because there’s still an assignment attached. When I switch back to Assignments, that item is still there.
->
-> The model also explains the dashboard. We save assignments as Pending or Completed. The app uses the deadline to tell whether pending work is overdue. If I complete overdue work and then reopen it, it can count as overdue again. I’ll hand it over to [next speaker].
