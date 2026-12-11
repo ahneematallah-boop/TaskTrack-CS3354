@@ -38,9 +38,8 @@
 
 | File | Purpose | Size | Key Sections |
 |------|---------|------|--------------|
-| **[Vinh-Tang-TRACEABILITY.md](Vinh-Tang-TRACEABILITY.md)** | Fresh complete matrix | 10 KB | 34 requirements mapped; status by category; evidence files |
-| **[Vinh-Tang-DIAGRAMS.md](Vinh-Tang-DIAGRAMS.md)** | ASCII & text diagrams | 9.4 KB | Requirement flow, status heatmap, priority roadmap |
-| **[Vinh-Tang-DIAGRAMS_MERMAID.md](Vinh-Tang-DIAGRAMS_MERMAID.md)** | Mermaid interactive diagrams | 7.4 KB | Pie charts, flow graphs, decision trees |
+| **[Vinh-Tang-Traceability-Matrix.md](Vinh-Tang-Traceability-Matrix.md)** | Fresh complete matrix | 10 KB | 34 requirements mapped; status by category; evidence files |
+| **[Vinh-Tang-Diagrams.md](Vinh-Tang-Diagrams.md)** | ASCII & text diagrams | 9.4 KB | Requirement flow, status heatmap, priority roadmap |
 
 ---
 
@@ -189,14 +188,12 @@ No blockers              L-1, L-2, L-3        L-4 through L-9    L-10 through L-
 
 ## All Documentation Files
 
-**[Vinh-Tang-TRACEABILITY.md](Vinh-Tang-TRACEABILITY.md)** — Complete requirement-to-code matrix (34 requirements)
+**[Vinh-Tang-Traceability-Matrix.md](Vinh-Tang-Traceability-Matrix.md)** — Complete requirement-to-code matrix (34 requirements)
 
-**[Vinh-Tang-DIAGRAMS.md](Vinh-Tang-DIAGRAMS.md)** — ASCII/text flow diagrams and heatmaps
+**[Vinh-Tang-Diagrams.md](Vinh-Tang-Diagrams.md)** — ASCII/text flow diagrams and heatmaps
 
-**[Vinh-Tang-DIAGRAMS_MERMAID.md](Vinh-Tang-DIAGRAMS_MERMAID.md)** — Interactive Mermaid diagrams
+**[Vinh-Tang-Traceability-Overview.md](Vinh-Tang-Traceability-Overview.md)** (this file) — Executive summary
 
-**[Vinh-Tang-TRACEABILITY_OVERVIEW.md](Vinh-Tang-TRACEABILITY_OVERVIEW.md)** (this file) — Executive summary
-
-**Visual PNG Diagrams** — 4 high-resolution charts generated
+**Visual PNG Diagrams** — 3 high-resolution charts generated
 
 All files ready for team review, stakeholder briefing, and sprint planning.

@@ -1,4 +1,4 @@
-# Known Limitations 
+# Known Limitations
 
 | ID | Issue | Impact | Fix | Effort |
 |----|-------|--------|-----|--------|
