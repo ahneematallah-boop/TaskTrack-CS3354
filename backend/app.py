@@ -1,4 +1,8 @@
-"""Run with python -m backend.app; local single-user JSON API."""
+"""HTTP adapter layer. Run with python -m backend.app; local single-user JSON API.
+
+Layer rule (ADR-001): routes translate HTTP to service calls and back.
+They hold no SQL and no business rules; storage is used only to initialize.
+"""
 import os
 import sqlite3
 from datetime import datetime, timezone
@@ -51,20 +55,19 @@ def create_app(config=None):
 
     @app.get("/api/health")
     def health():
-        storage.database().execute("SELECT count(*) FROM users").fetchone()
-        return jsonify(data={"status": "ok", "mode": "single-user", "timezone": app.config["TIMEZONE"]})
+        return jsonify(data=service.health())
 
     @app.route("/api/courses", methods=["GET", "POST"])
     def courses():
         if request.method == "POST":
             return jsonify(data=service.create_course(request.get_json())), 201
-        return jsonify(data=[dict(row) for row in storage.database().execute("SELECT * FROM courses ORDER BY name COLLATE NOCASE, id")])
+        return jsonify(data=service.courses())
 
     @app.route("/api/courses/<int:identifier>", methods=["PUT", "DELETE"])
     def course(identifier):
         if request.method == "PUT":
             return jsonify(data=service.update_course(identifier, request.get_json()))
-        service.delete("courses", identifier, request.args.get("confirmed"))
+        service.delete_course(identifier, request.args.get("confirmed"))
         return "", 204
 
     @app.route("/api/assignments", methods=["GET", "POST"])
@@ -82,7 +85,7 @@ def create_app(config=None):
             return jsonify(data=service.assignment(identifier))
         if request.method == "PUT":
             return jsonify(data=service.update_assignment(identifier, request.get_json()))
-        service.delete("assignments", identifier, request.args.get("confirmed"))
+        service.delete_assignment(identifier, request.args.get("confirmed"))
         return "", 204
 
     @app.patch("/api/assignments/<int:identifier>/status")
