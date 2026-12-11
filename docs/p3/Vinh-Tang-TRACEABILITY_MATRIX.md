@@ -42,8 +42,7 @@
 ## Status: 58% OK (21/36) | 25% PARTIAL | 11% DRIFTS | 6% NOT IMPL
 
 ## Recommended Work
+
 - **Before multi-user:** L-1, L-2, L-3 (15–22h)
 - **Before v1.0:** L-4–L-9 (29–43h)
 - **v1.1+:** L-10–L-18 (42–60h)
-
-
