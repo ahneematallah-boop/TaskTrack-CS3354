@@ -6,7 +6,7 @@
 
 ## Quick Start
 
-👉 **Start here:** [TRACEABILITY_OVERVIEW.md](TRACEABILITY_OVERVIEW.md) — 2-minute executive summary
+👉 **Start here:** [TRACEABILITY_OVERVIEW.md](Vinh-Tang-TRACEABILITY_OVERVIEW.md) — 2-minute executive summary
 
 ---
 
@@ -27,17 +27,17 @@
 
 | File | Purpose | Audience | Read Time |
 |------|---------|----------|-----------|
-| **[TRACEABILITY.md](TRACEABILITY.md)** | Complete requirement-to-code matrix (34 requirements) | Developers, architects | 15 min |
-| **[DIAGRAMS.md](DIAGRAMS.md)** | ASCII flow diagrams, status heatmap, roadmap | Everyone | 10 min |
-| **[DIAGRAMS_MERMAID.md](DIAGRAMS_MERMAID.md)** | Interactive Mermaid diagrams (render-ready) | Technical leads | 10 min |
+| **[TRACEABILITY.md](Vinh-Tang-TRACEABILITY.md)** | Complete requirement-to-code matrix (34 requirements) | Developers, architects | 15 min |
+| **[DIAGRAMS.md](Vinh-Tang-DIAGRAMS.md)** | ASCII flow diagrams, status heatmap, roadmap | Everyone | 10 min |
+| **[DIAGRAMS_MERMAID.md](Vinh-Tang-DIAGRAMS_MERMAID.md)** | Interactive Mermaid diagrams (render-ready) | Technical leads | 10 min |
 
 ### Quick Reference
 
 | File | Purpose | Audience | Read Time |
 |------|---------|----------|-----------|
-| **[TRACEABILITY_OVERVIEW.md](TRACEABILITY_OVERVIEW.md)** | Executive summary + decisions needed | Managers, PMs | 5 min |
-| **[TRACEABILITY_MATRIX.md](TRACEABILITY_MATRIX.md)** | Condensed requirement matrix (table format) | Quick lookup | 3 min |
-| **[TRACEABILITY_SUMMARY.txt](TRACEABILITY_SUMMARY.txt)** | One-page status snapshot | Stakeholders | 2 min |
+| **[TRACEABILITY_OVERVIEW.md](Vinh-Tang-TRACEABILITY_OVERVIEW.md)** | Executive summary + decisions needed | Managers, PMs | 5 min |
+| **[TRACEABILITY_MATRIX.md](Vinh-Tang-TRACEABILITY_MATRIX.md)** | Condensed requirement matrix (table format) | Quick lookup | 3 min |
+| **[TRACEABILITY_SUMMARY.txt](Vinh-Tang-TRACEABILITY_SUMMARY.txt)** | One-page status snapshot | Stakeholders | 2 min |
 
 ---
 
@@ -72,25 +72,25 @@
 ## 🗂️ Documentation by Use Case
 
 ### "I need a quick overview"
-→ [TRACEABILITY_OVERVIEW.md](TRACEABILITY_OVERVIEW.md) (5 min)
+→ [TRACEABILITY_OVERVIEW.md](Vinh-Tang-TRACEABILITY_OVERVIEW.md) (5 min)
 
 ### "I need to understand what's implemented"
-→ [TRACEABILITY.md](TRACEABILITY.md) — See status column (15 min)
+→ [TRACEABILITY.md](Vinh-Tang-TRACEABILITY.md) — See status column (15 min)
 
 ### "I need a visual picture"
 → **View PNG diagrams above** (2 min)
 
 ### "I need to plan the next sprint"
-→ [DIAGRAMS.md](DIAGRAMS.md) + [TRACEABILITY_OVERVIEW.md](TRACEABILITY_OVERVIEW.md) (15 min)
+→ [DIAGRAMS.md](Vinh-Tang-DIAGRAMS.md) + [TRACEABILITY_OVERVIEW.md](Vinh-Tang-TRACEABILITY_OVERVIEW.md) (15 min)
 
 ### "I need to explain status to stakeholders"
-→ [TRACEABILITY_SUMMARY.txt](TRACEABILITY_SUMMARY.txt) + PNG diagrams (5 min)
+→ [TRACEABILITY_SUMMARY.txt](Vinh-Tang-TRACEABILITY_SUMMARY.txt) + PNG diagrams (5 min)
 
 ### "I need comprehensive details"
-→ [TRACEABILITY.md](TRACEABILITY.md) + [DIAGRAMS.md](DIAGRAMS.md) (30 min)
+→ [TRACEABILITY.md](Vinh-Tang-TRACEABILITY.md) + [DIAGRAMS.md](Vinh-Tang-DIAGRAMS.md) (30 min)
 
 ### "I need interactive diagrams to embed"
-→ [DIAGRAMS_MERMAID.md](DIAGRAMS_MERMAID.md) — Copy/paste Mermaid code (10 min)
+→ [DIAGRAMS_MERMAID.md](Vinh-Tang-DIAGRAMS_MERMAID.md) — Copy/paste Mermaid code (10 min)
 
 ---
 

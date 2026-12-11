@@ -176,10 +176,10 @@ No blockers              L-1, L-2, L-3        L-4 through L-9    L-10 through L-
 
 ## 📚 All Documentation Files
 
-✅ **TRACEABILITY.md** — Complete requirement-to-code matrix (34 requirements)  
-✅ **DIAGRAMS.md** — ASCII/text flow diagrams and heatmaps  
-✅ **DIAGRAMS_MERMAID.md** — Interactive Mermaid diagrams  
-✅ **TRACEABILITY_OVERVIEW.md** (this file) — Executive summary  
+✅ **[Vinh-Tang-TRACEABILITY.md](Vinh-Tang-TRACEABILITY.md)** — Complete requirement-to-code matrix (34 requirements)  
+✅ **[Vinh-Tang-DIAGRAMS.md](Vinh-Tang-DIAGRAMS.md)** — ASCII/text flow diagrams and heatmaps  
+✅ **[Vinh-Tang-DIAGRAMS_MERMAID.md](Vinh-Tang-DIAGRAMS_MERMAID.md)** — Interactive Mermaid diagrams  
+✅ **[Vinh-Tang-TRACEABILITY_OVERVIEW.md](Vinh-Tang-TRACEABILITY_OVERVIEW.md)** (this file) — Executive summary  
 ✅ **Visual PNG Diagrams** — 4 high-resolution charts generated
 
 All files ready for team review, stakeholder briefing, and sprint planning.
