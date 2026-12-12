@@ -8,6 +8,7 @@
 **Semester:** Fall 2026
 
 **Team Members:**
+
 - Ahmed Neematallah
 - Ittehadul Karim
 - Matthew Oksanen
@@ -159,10 +160,12 @@ The use-case analysis describes each interaction, including the main flow, alter
 It also connects the use cases to their related Project 1 requirements.
 
 **Deliverables:**
+
 - [Use-Case Analysis](docs/p2-use-case-analysis.md)
 - [Use-Case Diagram](docs/diagrams/tasktrack-use-cases.png)
 
 **Contribution Evidence:**
+
 - [Ahmed's Pull Request #2](https://github.com/ahneematallah-boop/TaskTrack-CS3354/pull/2)
 
 ---
@@ -188,6 +191,7 @@ An API contract describes the communication between the frontend and backend.
 The architecture also defines component responsibilities and deployment assumptions.
 
 **Deliverables:**
+
 - [Architecture Document](docs/architecture.md)
 - [Architecture Diagram](diagrams/architecture.png)
 - [API Contract](docs/api.md)
@@ -195,6 +199,7 @@ The architecture also defines component responsibilities and deployment assumpti
 - [Person 2 Contribution Record](docs/person-2-contribution.md)
 
 **Contribution Evidence:**
+
 - [Karim's Pull Request #8](https://github.com/ahneematallah-boop/TaskTrack-CS3354/pull/8)
 - [Karim's Issue #7](https://github.com/ahneematallah-boop/TaskTrack-CS3354/issues/7)
 
@@ -215,11 +220,13 @@ The high-level design uses class and entity-relationship diagrams to show how th
 These models help connect the functional requirements to the proposed implementation.
 
 **Deliverables:**
+
 - [High-Level Design](docs/high-level-design.md)
 - [Class Diagram](docs/diagrams/class-diagram.png)
 - [ER Diagram](docs/diagrams/er-diagram.png)
 
 **Contribution Evidence:**
+
 - [High-Level Design Pull Request #6](https://github.com/ahneematallah-boop/TaskTrack-CS3354/pull/6)
 
 ---
@@ -246,9 +253,11 @@ The design decisions focus on usability, reliability, maintainability, security,
 We also included proposed measurable quality targets based on the Project 1 requirements.
 
 **Deliverable:**
+
 - [Design Rationale](docs/design-rationale.md)
 
 **Contribution Evidence:**
+
 - [Jackie's Pull Request #5](https://github.com/ahneematallah-boop/TaskTrack-CS3354/pull/5)
 - [Jackie's Issue #4](https://github.com/ahneematallah-boop/TaskTrack-CS3354/issues/4)
 
@@ -272,11 +281,13 @@ The traceability table connects:
 The table helps verify that important requirements are represented in the proposed design.
 
 **Deliverables:**
+
 - [Sequence Diagram](docs/diagrams/student-use-cases-sequence.svg)
 - [Sequence Description](docs/diagrams/student-table-sequence.md)
 - [Traceability Table](docs/traceability-table.md)
 
 **Contribution Evidence:**
+
 - [Vinh's Pull Request #3](https://github.com/ahneematallah-boop/TaskTrack-CS3354/pull/3)
 
 ---
@@ -330,6 +341,7 @@ The frontend documentation references screenshots for the following interactions
 | Saved Work After Restart | UC-10 |
 
 **Prototype Documentation:**
+
 - [Frontend Guide and Screenshot Links](frontend/README.md)
 - [Person 6 Contribution Record](docs/Person%206%20Contribution)
 
@@ -452,7 +464,7 @@ python3 frontend/dev_server.py
 
 Open the application at:
 
-http://localhost:5173
+<http://localhost:5173>
 
 The frontend development server forwards API requests to the backend running on port 5000.
 
@@ -559,7 +571,7 @@ We acknowledge the use of ChatGPT and Claude and the importance of checking AI-a
 
 **GitHub Repository:**
 
-https://github.com/ahneematallah-boop/TaskTrack-CS3354
+<https://github.com/ahneematallah-boop/TaskTrack-CS3354>
 
 The repository contains the Project 1 and Project 2 documentation, design diagrams, implementation files, prototype, and available individual contribution evidence.
 
