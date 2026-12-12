@@ -139,7 +139,7 @@ class BackendTests(unittest.TestCase):
         )
 
         with patch(
-            'backend.service.database',
+            'backend.storage.database',
             side_effect=sqlite3.OperationalError('disk unavailable')
         ):
             response = self.client.get('/api/dashboard')
