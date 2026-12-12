@@ -1,4 +1,4 @@
-# Known Limitations (Ultra-Compact)
+# Known Limitations
 
 | ID | Issue | Impact | Fix | Effort |
 |----|-------|--------|-----|--------|
@@ -7,7 +7,7 @@
 | **L-3** | No password hashing | Multi-user insecure | Add bcrypt/Argon2 | 3–4h |
 | **L-4** | No perf testing (200+ items) | UI freezes, slow | Load test, optimize DOM | 6–8h |
 | **L-5** | Dashboard not guaranteed refresh | Stale data shown | Event-based updates | 3–5h |
-| **L-6** | No backend input validation | 500 errors, DoS | Add validation, error handling | 2–3h |
+| **L-6** | No backend input validation | 500 errors, DoS risk | Add validation, error handling | 2–3h |
 | **L-7** | No frontend form validation | Blank fields saved | Client-side validation | 2–3h |
 | **L-8** | No mobile testing | Unusable on phones | Add media queries, test | 4–6h |
 | **L-9** | No usability testing | Confusing workflows | Gather feedback, iterate | 8–12h |

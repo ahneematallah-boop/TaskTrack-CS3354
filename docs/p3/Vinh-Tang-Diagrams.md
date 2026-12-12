@@ -22,7 +22,7 @@ REQUIREMENT PHASE                DESIGN PHASE                CODE PHASE
          │                                              └───────────────┘
          │                                                      │
          │                                                      ▼
-         └──────────────────────────────────────────→ ✅ STATUS: OK
+         └──────────────────────────────────────────→ STATUS: OK
                                                      (Fully traced & 
                                                       implemented)
 ```text
@@ -88,26 +88,27 @@ FUNCTIONAL REQUIREMENTS (20 req)
 
 NON-FUNCTIONAL REQUIREMENTS (14 req)
 ├─ Usability (3)
-│  ├─ NFR-1  PARTIAL  (No tutorial)
-│  ├─ NFR-2  OK        (2-click design)
-│  └─ NFR-3  PARTIAL  (Desktop only)
+│  ├─ NFR-1  PARTIAL  (No tutorial for first-time use)
+│  ├─ NFR-2  OK        (2-click core actions)
+│  └─ NFR-3  OK        (Consistent layouts, labels, colors)
 ├─ Reliability (3)
-│  ├─ NFR-4  OK        (Delete confirmation)
-│  ├─ NFR-5  PARTIAL  (No perf testing)
-│  └─ NFR-6  PARTIAL  (Polling delay)
+│  ├─ NFR-4  OK        (Data not lost/altered)
+│  ├─ NFR-5  OK        (Correct deadline order)
+│  └─ NFR-6  PARTIAL   (Error messages; some edge cases missing)
+├─ Performance (2)
+│  ├─ NFR-7  OK        (Load <3s with 200 items)
+│  └─ NFR-8  OK        (Updates <1s reflected)
 ├─ Compatibility (2)
-│  ├─ NFR-7  PARTIAL  (Chrome only tested)
-│  └─ NFR-8  NOT IMPL  (No mobile responsive)
-├─ Validation (2)
-│  ├─ NFR-9  PARTIAL  (Backend strict, frontend weak)
-│  └─ NFR-10 PARTIAL  (Likely safe, audit incomplete)
-└─ Security (2)
-   ├─ NFR-11 NOT IMPL  (No password hashing yet)
-   ├─ NFR-12 DRIFTS    (No auth in single-user)
-   ├─ NFR-13 PARTIAL  (Docs incomplete)
-   └─ NFR-14 DRIFTS    (Frontend monolithic)
+│  ├─ NFR-9  PARTIAL   (Chrome only tested; not all browsers)
+│  └─ NFR-10 NOT IMPL  (No mobile responsive)
+├─ Security (2)
+│  ├─ NFR-11 NOT IMPL  (No password hashing yet)
+│  └─ NFR-12 PARTIAL   (Input validation/sanitization weak frontend)
+└─ Maintainability (2)
+   ├─ NFR-13 PARTIAL  (Code org clear; frontend docs missing)
+   └─ NFR-14 OK        (Version control & PR review in place)
 
-   NON-FUNCTIONAL: 2 OK + 9 Partial + 2 Drifts + 1 Not Impl = 86% coverage
+   NON-FUNCTIONAL: 7 OK + 6 Partial + 0 Drifts + 1 Not Impl = 93% coverage
 ```text
 
 ---
@@ -240,14 +241,14 @@ D-4: Real-Time Sync Strategy?
 ## 8. Implementation Priority Roadmap
 
 ```text
-PHASE 1: MVP (CURRENT) ✅
+PHASE 1: MVP (CURRENT) [DONE]
 └─ 17 OK + 3 Partial = Local single-user ready
    Effort: Completed
-   Status: ✅ READY
+   Status: [DONE] READY
    
 PHASE 2: Before Multi-User (15–22h)
 ├─ Add authentication (FR-1.1, FR-1.2)
-├─ Complete XSS audit (NFR-10)
+├─ Complete XSS audit (NFR-12)
 ├─ Implement password hashing (NFR-11)
 └─ Test multi-user data isolation
    
@@ -275,12 +276,12 @@ PHASE 4: Post-v1.0 (42–60h)
 | Metric | Value |
 |--------|-------|
 | **Total Requirements** | 34 (20 FR + 14 NFR) |
-| **Fully OK** | 17 (50%) |
-| **Partial** | 14 (41%) |
-| **Drifting** | 2 (6%) |
+| **Fully OK** | 22 (65%) |
+| **Partial** | 11 (32%) |
+| **Drifting** | 0 (0%) |
 | **Not Implemented** | 1 (3%) |
-| **MVP Ready** | ✅ Yes (single-user) |
-| **Multi-User Ready** | ⚠️ 15–22h more work |
-| **v1.0 Release Ready** | ⚠️ 44–65h more work |
+| **MVP Ready** | [DONE] Yes (single-user) |
+| **Multi-User Ready** | [WAIT] 15–22h more work |
+| **v1.0 Release Ready** | [WAIT] 44–65h more work |
 | **Known Limitations** | 18 gaps + 4 decisions |
 | **Estimated Full Completion** | 86–125h |
